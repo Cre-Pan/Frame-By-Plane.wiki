@@ -1,24 +1,29 @@
-# Developer Tools
+# Diagnostics and developer tools
 
-The Developer section contains diagnostics and validation tools intended for testing, debugging and release preparation.
+Frame By Plane 7.1.18 puts production-facing checks in **Project Health** and keeps the native Blender regression suite in the source repository.
 
-Typical checks include:
+## Project Health
 
-- registered operator discovery;
-- effect and scene regression checks;
-- save and reopen validation;
-- Undo / Redo validation;
-- Eevee / Cycles parity checks;
-- project diagnostics and copyable error reports.
+Use Project Health to inspect managed layers, effects, compositor packages, missing media and project state. Copy the diagnostic report before opening a technical issue; it is designed to provide actionable state without uploading the `.blend` file.
 
-## Experimental tools
+## Native Blender 5.2 validation
 
-Experimental features may change or be disabled by default. They should not be considered part of the stable workflow until promoted into a public release.
+Release qualification covers:
+
+- extension manifest and platform archive validation;
+- background regression tests;
+- interactive Viewport redraw and Preferences reload tests;
+- add-on registration and reload;
+- save and reopen persistence;
+- Grease Pencil native effect ownership and duplicate repair;
+- compositor graph snapshots, rollback and fail-closed Safe Repair;
+- package CRC, static parsing and reproducible build hashes.
+
+Run the repository suite with `frame_by_plane/tests/run_blender_lts.py` and Blender 5.2. Experimental tests may change and are not part of the stable artist workflow.
 
 ## Before reporting a technical issue
 
-1. Reproduce the problem in a small scene.
-2. Run the available diagnostics.
-3. Copy the relevant report.
-4. Include the exact Blender and Frame By Plane versions.
-5. Remove private or copyrighted assets before uploading a test file.
+1. Reproduce the problem in a small scene or factory-startup file.
+2. Run Project Health and copy the relevant diagnostic report.
+3. Include exact Blender, Frame By Plane, operating-system and CPU versions.
+4. Remove private or copyrighted assets before uploading a test file.

@@ -1,29 +1,24 @@
-# 🎞️ Frame By Plane Wiki
+# Frame By Plane for Blender 5.2
 
-**Frame By Plane** extends Blender's image-plane workflow for animation, layered artwork and 2.5D multiplane scenes.
+**Frame By Plane is a Blender 5.2 LTS add-on for image-sequence animation, Grease Pencil, layered PSD and Procreate artwork, 2.5D multiplane scenes, compositing and non-destructive effects.**
 
-It can import images, image sequences, folders, PSD files and Procreate projects as controllable planes, then manage timing, layers, effects, masks, blend modes, camera depth and rendering inside Blender.
+It extends Blender's Images as Planes workflow with production controls for timing, layers, masks, camera depth, rendering and frame-by-frame animation.
 
 ## Start here
 
-- [[Installation]] — install the correct package for your computer.
-- [[Quick Start]] — create your first animated plane.
-- [[Importing Images and Layered Projects]] — understand the available import workflows.
-- [[Layers and Timing]] — organize planes and control sequence playback.
-- [[Effects and Masks]] — add non-destructive effects and masks.
-- [[Multiplane and Camera]] — build depth and camera movement.
-- [[Troubleshooting]] — solve the most common problems.
+- [[Installation]] — choose the correct Windows, macOS or Linux package and update safely.
+- [[Quick Start]] — create a first animated plane.
+- [[Importing Images and Layered Projects]] — understand still, sequence, PSD and Procreate imports.
+- [[Features]] — overview of image sequences, layered artwork, Grease Pencil, effects, masks and rendering.
+- [[Layers and Timing]] — organize planes and control playback.
+- [[Grease Pencil Effects]] — work with Blender-native modifiers and Shader Effects from one stack.
+- [[Effects and Masks]] — build non-destructive looks and masks.
+- [[Multiplane and Camera]] — create parallax and 2.5D camera movement.
+- [[Compositor Safe Repair]] — understand graph preservation, snapshots and fail-closed repair.
+- [[Troubleshooting]] — resolve common Blender 5.2 installation and project issues.
 
-## Requirements
+## Current stable release
 
-- **Blender 5.1.2 or newer**
-- Frame By Plane **6.1 LTS**
-- Windows x64 / ARM64, macOS Intel / Apple Silicon, or Linux x64
+Frame By Plane **7.1.18** targets **Blender 5.2.x LTS**. This stability update restores persistent ownership for all 27 native Grease Pencil effect backends, adds Expand All and Collapse All controls, and hardens compositor Safe Repair for Blender 5.2 values.
 
-## Useful links
-
-- [Blender Extensions page](https://extensions.blender.org/add-ons/frame-by-plane/)
-- [Latest GitHub release](../releases/latest)
-- [Report a bug or request a feature](../issues/new/choose)
-
-> Frame By Plane is designed for animation, but it can also be used for still images, backgrounds, cutout scenes, compositing and 2.5D artwork.
+[Download the latest release](https://github.com/Cre-Pan/Frame-By-Plane/releases/latest) · [Report an issue](https://github.com/Cre-Pan/Frame-By-Plane/issues)

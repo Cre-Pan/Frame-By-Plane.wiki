@@ -1,47 +1,36 @@
-# Effects and Masks
+# Effects and masks in Blender 5.2
 
-Frame By Plane 6.1 includes **62 built-in effects** covering distortion, color, blur, stylization, masks, compositing and geometry utilities.
+Frame By Plane 7.1.18 provides **106 managed effects** across 2D image treatment, Geometry Nodes, compositing utilities and masks. It also controls 27 supported Blender-native Grease Pencil modifier and Shader Effect backends.
 
-## Adding an effect
+## Add and arrange an effect
 
-1. Select a compatible Frame By Plane plane.
-2. Open the **Effects** section.
-3. Add an effect from the effect menu.
-4. Adjust its parameters.
-5. Reorder or temporarily disable it from the Effects List.
+1. Select a compatible Frame By Plane image plane, generated object or Grease Pencil object.
+2. Open the relevant **Effects** section.
+3. Add an effect from the context-aware menu.
+4. Adjust its parameters and viewport or render quality when available.
+5. Reorder, reset, disable or remove it from the effect stack.
 
-Effects are designed to remain editable. Their final appearance can depend on the render engine, source alpha, plane scale and effect order.
+Effects remain editable. Final appearance can depend on render engine, source alpha, plane scale, modifier order and masks.
 
-## Effect order
+## Effect order matters
 
-Effects are evaluated as a stack. Moving an effect above or below another can produce a different result.
+Effects are evaluated as a stack. For example, `Pixelate > Edge Work > Recolor` does not produce the same result as `Recolor > Pixelate > Edge Work`.
 
-For example:
-
-```text
-Pixelate → Edge Work → Recolor
-```
-
-will not look the same as:
-
-```text
-Recolor → Pixelate → Edge Work
-```
+The Grease Pencil stack in 7.1.18 includes **Expand All** and **Collapse All** controls. Frame By Plane ownership metadata protects untagged artist-created native effects from automatic cleanup.
 
 ## Masks
 
-Masks can restrict an effect to selected areas. Available approaches include geometric shapes, image-based masks, clipping relationships, alpha/luma mattes and procedural masks.
-
-Useful mask types include:
+Masks restrict an effect to selected areas. Supported approaches include:
 
 - Square, Circle and Triangle masks;
 - Clipping and Imported masks;
 - Color, Luminance and Channel masks;
 - Gradient and Noise masks;
-- Alpha and Luma mattes.
+- Alpha and Luma mattes;
+- Grease Pencil masks with preview and baked output.
 
 ## Alpha-aware geometry
 
-Geometry effects such as cutout and thickness tools can use the source image alpha to generate more convincing 2.5D shapes. Transparent source images and adequate resolution produce the best results.
+Cutout, thickness and generated-geometry effects can use source alpha to produce 2.5D shapes. Transparent source images and adequate working resolution give the best contours.
 
-See [[Effect Reference]] for the complete built-in list.
+See [[Effect Reference]] for the registry overview and [[Grease Pencil Effects]] for Blender 5.2 ownership and duplicate-repair behavior.

@@ -1,36 +1,31 @@
-# Installation
+# Install Frame By Plane in Blender 5.2
 
-## Download the correct package
+Frame By Plane 7.1.18 supports Blender 5.2.x LTS on Windows, macOS and Linux.
 
-Open the [latest GitHub release](../releases/latest) and choose the ZIP matching your computer.
+## Choose the correct package
 
-| Computer | Package name |
+| Computer | GitHub release asset |
 |---|---|
-| Most Windows computers | `frame_by_plane-6.1.0-windows_x64.zip` |
-| Windows on ARM | `frame_by_plane-6.1.0-windows_arm64.zip` |
-| Apple Silicon Mac | `frame_by_plane-6.1.0-macos_arm64.zip` |
-| Intel Mac | `frame_by_plane-6.1.0-macos_x64.zip` |
-| 64-bit Linux | `frame_by_plane-6.1.0-linux_x64.zip` |
+| Most Windows PCs | `frame_by_plane-7.1.18-windows_x64.zip` |
+| Windows on ARM | `frame_by_plane-7.1.18-windows_arm64.zip` |
+| Apple Silicon Mac | `frame_by_plane-7.1.18-macos_arm64.zip` |
+| Intel Mac | `frame_by_plane-7.1.18-macos_x64.zip` |
+| 64-bit Linux | `frame_by_plane-7.1.18-linux_x64.zip` |
 
-The universal package works across supported systems, but it is larger because it contains every platform dependency.
+Do not use GitHub's automatically generated **Source code (zip)** archive. The platform package includes the native Python dependencies required for PSD and Procreate import.
 
-## Install in Blender
+## Install from disk
 
-1. Open **Edit → Preferences → Get Extensions**.
-2. Open the menu in the upper-right corner.
-3. Select **Install from Disk**.
-4. Choose the downloaded ZIP **without extracting it**.
-5. Confirm the installation and enable Frame By Plane if required.
+1. Download the matching asset from the [latest GitHub release](https://github.com/Cre-Pan/Frame-By-Plane/releases/latest).
+2. In Blender, open **Edit > Preferences > Get Extensions**.
+3. Open the menu at the top right and choose **Install from Disk**.
+4. Select the ZIP without extracting it.
+5. Search for **Frame By Plane** and enable it if needed.
 
-> Do not install GitHub's automatically generated **Source code (zip)** file. It is not the packaged Blender extension.
+The Frame By Plane tab appears in the 3D View sidebar.
 
-## Updating
+## Update cleanly
 
-1. Download the new package for your platform.
-2. Install it from disk using the same procedure.
-3. Restart Blender when requested.
-4. Keep a backup of important `.blend` projects before major updates.
+For a normal patch update, install the new ZIP over the existing extension and restart Blender. If Blender keeps loading an older version, remove Frame By Plane from Preferences, restart Blender, then install the new package.
 
-## Uninstalling
-
-Open **Edit → Preferences → Get Extensions**, find Frame By Plane, open its menu and choose **Uninstall**.
+Check the installed version in **Preferences > Add-ons/Extensions > Frame By Plane**. It should report **7.1.18**.

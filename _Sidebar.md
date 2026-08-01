@@ -1,8 +1,9 @@
-## 🎞️ Frame By Plane
+## Frame By Plane
 
 - [[Home]]
 - [[Installation]]
 - [[Quick Start]]
+- [[Features]]
 
 ### Workflow
 
@@ -15,6 +16,8 @@
 
 - [[Effects and Masks]]
 - [[Effect Reference]]
+- [[Grease Pencil Effects]]
+- [[Compositor Safe Repair]]
 
 ### Help
 
@@ -26,3 +29,6 @@
 
 - [[Developer Tools]]
 - [[Release History]]
+
+- [Latest release](https://github.com/Cre-Pan/Frame-By-Plane/releases/latest)
+- [Issue tracker](https://github.com/Cre-Pan/Frame-By-Plane/issues)
