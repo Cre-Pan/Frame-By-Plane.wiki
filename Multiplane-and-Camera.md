@@ -17,6 +17,10 @@ A multiplane scene creates depth by placing artwork on separate planes at differ
 
 Choose the projection that best matches the visual style of the shot.
 
+## Camera formats in 7.2
+
+The 7.2 pre-release separates the image shape from the render resolution. Choose a landscape-first aspect such as 1:1, 4:5 or 16:9, then use the orientation button to swap horizontal and vertical output. Width and Height remain visible beside the resolution preset; with the link enabled, changing one side preserves the selected aspect ratio. Camera format presets can be saved for reuse.
+
 ## Camera-facing tools
 
 Camera Billboard and related utilities can help keep planes facing the active camera or maintain a more stable apparent scale.

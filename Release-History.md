@@ -1,5 +1,16 @@
 # Frame By Plane release history
 
+## 7.2.0 pre-release — September 4, 2026
+
+- Added independent Grease Pencil Stroke and Fill selectors in Draw, Vertex Paint and Edit modes.
+- Added Undo-safe color swap, Stroke sampling, Close Gap and Edit Mode color edits.
+- Added landscape-first aspect presets, linked Width/Height pixels, orientation swap and camera format presets.
+- Added the Image-style Frame By Plane panel in Object Data Properties.
+- Made managed compositor rendering explicitly opt-in while preserving artist graphs and render state.
+- Revalidated 133 effect paths and isolated install, reload, template-switch and import workflows in Blender 5.2.
+
+See [[Frame By Plane 7.2 Pre-release]] for the testing guide and platform downloads.
+
 ## 7.1.18 LTS — August 1, 2026
 
 - Stabilized ownership for all 27 supported native Grease Pencil effect backends on Blender 5.2.

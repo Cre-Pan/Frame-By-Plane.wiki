@@ -10,6 +10,10 @@ Version 7.1.18 adds snapshot support for Blender RNA arrays and mathutils color,
 
 Unknown RNA values remain unsupported intentionally. If Safe Repair cannot serialize a value, it cancels without editing the artist graph. This protects custom compositor setups from partial repair.
 
+## Render opt-in in 7.2
+
+Building or inspecting Frame By Plane compositor nodes no longer changes F12 output automatically. Enable the managed compositor explicitly when it should participate in a render. Disabling it restores the previous render state while leaving artist-created nodes and links untouched.
+
 If repair cancels:
 
 1. Save a copy of the `.blend` file.

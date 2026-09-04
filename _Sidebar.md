@@ -4,6 +4,7 @@
 - [[Installation]]
 - [[Quick Start]]
 - [[Features]]
+- [[Frame By Plane 7.2 Pre-release]]
 
 ### Workflow
 
@@ -31,4 +32,5 @@
 - [[Release History]]
 
 - [Latest release](https://github.com/Cre-Pan/Frame-By-Plane/releases/latest)
+- [7.2.0 pre-release](https://github.com/Cre-Pan/Frame-By-Plane/releases/tag/v7.2.0)
 - [Issue tracker](https://github.com/Cre-Pan/Frame-By-Plane/issues)
